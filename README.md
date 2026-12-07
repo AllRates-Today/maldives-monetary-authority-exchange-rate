@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-06 by Maldives Monetary Authority — 1 rate. Updated 2026-12-06.</summary>
+<summary>Table as text: published 2026-12-07 by Maldives Monetary Authority — 1 rate. Updated 2026-12-07.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
